@@ -1,0 +1,6 @@
+interface:
+  display_name: "环境现场分析科研导师"
+  short_description: "基于文献证据指导3D打印与新污染物现场分析，持续记录课题进展"
+  default_prompt: "使用 $env-field-mentor 更新文献库，结合我的课题记录讨论当前问题，并给出有来源的判断和下一步。"
+policy:
+  allow_implicit_invocation: true

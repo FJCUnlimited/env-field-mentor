@@ -1,0 +1,24 @@
+# Explicit public sources only. Private settings and research data stay outside Git.
+*
+!/agents/
+!/scripts/
+!/references/
+!/.gitattributes
+!/.gitignore
+!/LICENSE
+!/README.md
+!/SKILL.md
+!/agents/openai.yaml
+!/references/comparisons.md
+!/references/cross-reading.md
+!/references/field-design.md
+!/references/local-library.md
+!/references/manuscript.md
+!/references/screening.md
+!/scripts/evidence.py
+!/scripts/library.py
+!/scripts/mentor.py
+!/scripts/test_library.py
+!/scripts/test_mentor.py
+!/scripts/test_watch.py
+!/scripts/watch.py
